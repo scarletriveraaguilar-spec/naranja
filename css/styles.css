@@ -1,0 +1,130 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f5f7;
+    color:#1f2933;
+
+}
+
+.header{
+ 
+    width: 100%;
+    min-height:100px;
+    background-color: #cb6734;
+    padding: 0 10%;
+    display:flex; 
+    justify-content: flex-start;
+    align-items: center;
+    box-shadow: 0 4px 18px rgba(31,41,51,0.08);
+    position:sticky;
+    top:0;
+    z-index:100;
+
+
+} 
+
+.brand h2{
+    color:#2c2eb6; 
+    font-size: 43px;
+    width: 800;
+
+
+}
+
+.nav {
+    display: flex;
+    gap: 80px;
+    align-items: center;
+    margin-left: 300px;
+     
+}
+
+
+.nav a{
+    text-decoration: none;
+    color: #ecf6ff;
+    font-size: 23px;
+    font-weight: 600;
+    
+
+}
+
+.head-img{
+    margin-left:auto; 
+    
+}
+
+.A{
+   width: 80px;     
+    height: 80px;  
+}
+
+
+.hero{
+
+    
+
+
+    width: 100%;
+    min-height:690px;
+    background-color: #dc9b7a;
+   
+    display:flex; 
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 18px rgba(31,41,51,0.08);
+   padding: 0 10%;
+
+} 
+
+.hero-let{
+    
+    width:70%;
+    display: flex;
+    flex-direction:column;   /* Los hijos van uno debajo del otro */
+    justify-content:space-evenly; /* centra verticalmente */
+    align-items:center; /* centra horizontalmente */
+      gap:18px; /* espacio entee los elementos */
+
+
+}
+
+.let h3{
+   
+color:#0d3d10; 
+    font-size: 70px;
+  text-align: center; 
+     display:flex; 
+     
+    justify-content: space-between;
+
+}
+.let p{
+    color:#060b06; 
+    font-size: 20px;
+    text-align: center; 
+     display:flex; 
+     
+    justify-content: space-between;
+}
+
+
+.im{
+    width: 30%;
+    display: flex;
+    flex-direction:column;   /* Los hijos van uno debajo del otro */
+    justify-content:space-evenly; /* centra verticalmente */
+    align-items:center; /* centra horizontalmente */
+    gap:18px; /* espacio entee los elementos */
+}
+
+.B{
+
+    width: 600px;     
+    height: 600px;  
+}
